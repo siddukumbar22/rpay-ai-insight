@@ -1,0 +1,498 @@
+{
+  "transactions": [
+    {
+      "id": "tx-1783015394589-932",
+      "description": "entertainment",
+      "amount": 2100,
+      "type": "debit",
+      "category": "Others",
+      "confidence": 50,
+      "date": "2026-07-02",
+      "timestamp": "2026-07-02T18:03:14.589Z"
+    },
+    {
+      "id": "tx-1782928428855-541",
+      "description": "uber",
+      "amount": 3000,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T17:53:48.855Z"
+    },
+    {
+      "id": "tx-1782928364044-588",
+      "description": "blinkit",
+      "amount": 5500,
+      "type": "debit",
+      "category": "Groceries",
+      "confidence": 95,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T17:52:44.044Z"
+    },
+    {
+      "id": "tx-1782928159709-58",
+      "description": "grocries",
+      "amount": 5500,
+      "type": "debit",
+      "category": "Others",
+      "confidence": 50,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T17:49:19.709Z"
+    },
+    {
+      "id": "tx-curr-1",
+      "description": "TechCorp Salary",
+      "amount": 45000,
+      "type": "credit",
+      "category": "Income",
+      "confidence": 99,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T03:30:00.000Z"
+    },
+    {
+      "id": "tx-curr-2",
+      "description": "Uber Ride",
+      "amount": 250,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T05:00:00.000Z"
+    },
+    {
+      "id": "tx-curr-3",
+      "description": "Swiggy Dinner",
+      "amount": 520,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-07-01",
+      "timestamp": "2026-07-01T14:45:00.000Z"
+    },
+    {
+      "id": "tx-last-1",
+      "description": "TechCorp Salary",
+      "amount": 45000,
+      "type": "credit",
+      "category": "Income",
+      "confidence": 99,
+      "date": "2026-06-01",
+      "timestamp": "2026-06-01T03:30:00.000Z"
+    },
+    {
+      "id": "tx-last-2",
+      "description": "Society House Rent",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Rent",
+      "confidence": 99,
+      "date": "2026-06-02",
+      "timestamp": "2026-06-02T05:30:00.000Z"
+    },
+    {
+      "id": "tx-last-3",
+      "description": "Airtel Broadband",
+      "amount": 799,
+      "type": "debit",
+      "category": "Utilities",
+      "confidence": 97,
+      "date": "2026-06-05",
+      "timestamp": "2026-06-05T04:30:00.000Z"
+    },
+    {
+      "id": "tx-last-4",
+      "description": "Netflix Subscription",
+      "amount": 499,
+      "type": "debit",
+      "category": "Entertainment",
+      "confidence": 98,
+      "date": "2026-06-16",
+      "timestamp": "2026-06-16T08:30:00.000Z"
+    },
+    {
+      "id": "tx-last-5",
+      "description": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "confidence": 98,
+      "date": "2026-06-11",
+      "timestamp": "2026-06-11T03:00:00.000Z"
+    },
+    {
+      "id": "tx-last-6",
+      "description": "BESCOM Electricity",
+      "amount": 3100,
+      "type": "debit",
+      "category": "Utilities",
+      "confidence": 97,
+      "date": "2026-06-28",
+      "timestamp": "2026-06-28T10:30:00.000Z"
+    },
+    {
+      "id": "tx-last-7",
+      "description": "Swiggy Delivery",
+      "amount": 650,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-29",
+      "timestamp": "2026-06-29T15:00:00.000Z"
+    },
+    {
+      "id": "tx-last-8",
+      "description": "Swiggy Delivery",
+      "amount": 420,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-22",
+      "timestamp": "2026-06-22T07:45:00.000Z"
+    },
+    {
+      "id": "tx-last-9",
+      "description": "Swiggy Delivery",
+      "amount": 850,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-15",
+      "timestamp": "2026-06-15T15:30:00.000Z"
+    },
+    {
+      "id": "tx-last-10",
+      "description": "Swiggy Delivery",
+      "amount": 710,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-08",
+      "timestamp": "2026-06-08T14:15:00.000Z"
+    },
+    {
+      "id": "tx-last-11",
+      "description": "McDonalds Burger",
+      "amount": 420,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-27",
+      "timestamp": "2026-06-27T12:50:00.000Z"
+    },
+    {
+      "id": "tx-last-12",
+      "description": "McDonalds Family Meal",
+      "amount": 980,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-13",
+      "timestamp": "2026-06-13T07:30:00.000Z"
+    },
+    {
+      "id": "tx-last-13",
+      "description": "Zomato Food",
+      "amount": 1200,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-23",
+      "timestamp": "2026-06-23T15:40:00.000Z"
+    },
+    {
+      "id": "tx-last-14",
+      "description": "Zomato Office lunch",
+      "amount": 550,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-09",
+      "timestamp": "2026-06-09T08:00:00.000Z"
+    },
+    {
+      "id": "tx-last-15",
+      "description": "Starbucks Coffee",
+      "amount": 380,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-19",
+      "timestamp": "2026-06-19T10:45:00.000Z"
+    },
+    {
+      "id": "tx-last-16",
+      "description": "Uber Cabs",
+      "amount": 180,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-06-29",
+      "timestamp": "2026-06-29T14:10:00.000Z"
+    },
+    {
+      "id": "tx-last-17",
+      "description": "Uber Cabs",
+      "amount": 180,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-06-29",
+      "timestamp": "2026-06-29T14:15:00.000Z"
+    },
+    {
+      "id": "tx-last-18",
+      "description": "Uber Cabs",
+      "amount": 220,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-06-21",
+      "timestamp": "2026-06-21T03:00:00.000Z"
+    },
+    {
+      "id": "tx-last-19",
+      "description": "Uber Cabs",
+      "amount": 180,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-06-14",
+      "timestamp": "2026-06-14T12:30:00.000Z"
+    },
+    {
+      "id": "tx-last-20",
+      "description": "Shell Petrol Station",
+      "amount": 1200,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-06-16",
+      "timestamp": "2026-06-16T06:30:00.000Z"
+    },
+    {
+      "id": "tx-last-21",
+      "description": "Zepto Groceries",
+      "amount": 1100,
+      "type": "debit",
+      "category": "Groceries",
+      "confidence": 95,
+      "date": "2026-06-30",
+      "timestamp": "2026-06-30T05:30:00.000Z"
+    },
+    {
+      "id": "tx-last-22",
+      "description": "Blinkit Delivery",
+      "amount": 850,
+      "type": "debit",
+      "category": "Groceries",
+      "confidence": 95,
+      "date": "2026-06-24",
+      "timestamp": "2026-06-24T10:00:00.000Z"
+    },
+    {
+      "id": "tx-last-23",
+      "description": "Zepto Daily Milk",
+      "amount": 620,
+      "type": "debit",
+      "category": "Groceries",
+      "confidence": 95,
+      "date": "2026-06-17",
+      "timestamp": "2026-06-17T03:45:00.000Z"
+    },
+    {
+      "id": "tx-last-24",
+      "description": "Blinkit Weekend Grocery",
+      "amount": 1400,
+      "type": "debit",
+      "category": "Groceries",
+      "confidence": 95,
+      "date": "2026-06-10",
+      "timestamp": "2026-06-10T05:15:00.000Z"
+    },
+    {
+      "id": "tx-last-25",
+      "description": "Amazon.in Shopping",
+      "amount": 6300,
+      "type": "debit",
+      "category": "Shopping",
+      "confidence": 92,
+      "date": "2026-06-17",
+      "timestamp": "2026-06-17T09:30:00.000Z"
+    },
+    {
+      "id": "tx-last-26",
+      "description": "Zara Apparel",
+      "amount": 3800,
+      "type": "debit",
+      "category": "Shopping",
+      "confidence": 92,
+      "date": "2026-06-27",
+      "timestamp": "2026-06-27T11:00:00.000Z"
+    },
+    {
+      "id": "tx-last-27",
+      "description": "Apollo Pharmacy",
+      "amount": 420,
+      "type": "debit",
+      "category": "Healthcare",
+      "confidence": 95,
+      "date": "2026-06-19",
+      "timestamp": "2026-06-19T05:30:00.000Z"
+    },
+    {
+      "id": "tx-last-28",
+      "description": "Doctor Consultation",
+      "amount": 800,
+      "type": "debit",
+      "category": "Healthcare",
+      "confidence": 95,
+      "date": "2026-06-03",
+      "timestamp": "2026-06-03T05:00:00.000Z"
+    },
+    {
+      "id": "tx-last-29",
+      "description": "Groww Mutual Fund SIP",
+      "amount": 5000,
+      "type": "debit",
+      "category": "Investments",
+      "confidence": 97,
+      "date": "2026-06-11",
+      "timestamp": "2026-06-11T04:30:00.000Z"
+    },
+    {
+      "id": "tx-anom-1",
+      "description": "Sheraton Diner & Lounge",
+      "amount": 5200,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-06-13",
+      "timestamp": "2026-06-13T16:00:00.000Z"
+    },
+    {
+      "id": "tx-anom-2",
+      "description": "Apple Store Online",
+      "amount": 18400,
+      "type": "debit",
+      "category": "Shopping",
+      "confidence": 92,
+      "date": "2026-06-20",
+      "timestamp": "2026-06-20T21:15:00.000Z"
+    },
+    {
+      "id": "tx-prev-1",
+      "description": "TechCorp Salary",
+      "amount": 45000,
+      "type": "credit",
+      "category": "Income",
+      "confidence": 99,
+      "date": "2026-05-02",
+      "timestamp": "2026-05-02T03:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-2",
+      "description": "Society House Rent",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Rent",
+      "confidence": 99,
+      "date": "2026-05-03",
+      "timestamp": "2026-05-03T05:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-3",
+      "description": "Airtel Broadband",
+      "amount": 799,
+      "type": "debit",
+      "category": "Utilities",
+      "confidence": 97,
+      "date": "2026-05-06",
+      "timestamp": "2026-05-06T04:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-4",
+      "description": "Netflix Subscription",
+      "amount": 499,
+      "type": "debit",
+      "category": "Entertainment",
+      "confidence": 98,
+      "date": "2026-05-17",
+      "timestamp": "2026-05-17T08:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-5",
+      "description": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "confidence": 98,
+      "date": "2026-05-12",
+      "timestamp": "2026-05-12T03:00:00.000Z"
+    },
+    {
+      "id": "tx-prev-6",
+      "description": "Shell Petrol Station",
+      "amount": 1200,
+      "type": "debit",
+      "category": "Transportation",
+      "confidence": 96,
+      "date": "2026-05-17",
+      "timestamp": "2026-05-17T06:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-7",
+      "description": "MakeMyTrip Flight Booking",
+      "amount": 8500,
+      "type": "debit",
+      "category": "Travel",
+      "confidence": 94,
+      "date": "2026-05-12",
+      "timestamp": "2026-05-12T08:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-8",
+      "description": "Apollo Pharmacy",
+      "amount": 350,
+      "type": "debit",
+      "category": "Healthcare",
+      "confidence": 95,
+      "date": "2026-05-20",
+      "timestamp": "2026-05-20T05:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-9",
+      "description": "Groww Mutual Fund SIP",
+      "amount": 5000,
+      "type": "debit",
+      "category": "Investments",
+      "confidence": 97,
+      "date": "2026-05-12",
+      "timestamp": "2026-05-12T04:30:00.000Z"
+    },
+    {
+      "id": "tx-prev-10",
+      "description": "Swiggy Delivery",
+      "amount": 540,
+      "type": "debit",
+      "category": "Food & Dining",
+      "confidence": 98,
+      "date": "2026-05-14",
+      "timestamp": "2026-05-14T14:30:00.000Z"
+    }
+  ],
+  "budgets": {
+    "Food & Dining": 8500,
+    "Groceries": 5000,
+    "Transportation": 3000,
+    "Rent": 15000,
+    "Utilities": 4000,
+    "Entertainment": 2000,
+    "Healthcare": 2000,
+    "Shopping": 7000,
+    "Travel": 10000,
+    "Investments": 10000,
+    "Others": 3000,
+    "Salary Goal": 45000
+  }
+}
